@@ -63,3 +63,4 @@ In conclusion, this project serves as an excellent demonstration of real-time we
 
 
 #OUTPUT
+<img width="1297" height="813" alt="Image" src="https://github.com/user-attachments/assets/7301cf64-b8ff-4619-985b-6febfee97b92" />
